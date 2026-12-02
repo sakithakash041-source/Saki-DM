@@ -1,4 +1,4 @@
-# Saki-DM### Hi there, I'm [ඔබේ නම] 👋
+### Hi there, I'm [ඔබේ නම] 👋
 
 I am a [ඔබේ වෘත්තිය හෝ ශිෂ්‍යයෙක් නම් ඒ බව - උදා: Software Engineering Undergraduate / Web Developer] from Sri Lanka 🇱🇰.
 
